@@ -1,4 +1,4 @@
-# Morituri Neon
+# Noxii Rovina
 
 FPS 3 contro 3 dentro il Colosseo, con sette città italiane da demolire.
 
@@ -6,4 +6,4 @@ Questa cartella contiene gli aggiornamenti del gioco. Il gioco per Windows li sc
 
 `aggiornamento/versione.json` indica l'ultima versione ed è firmato. Il gioco accetta solo file con quella firma.
 
-Suoni: in parte registrazioni libere (CC0) di Kenney (kenney.nl) e degli autori di OpenGameArt e Freesound, rielaborate.
+Suoni: in parte registrazioni libere (CC0) di Kenney e degli autori di OpenGameArt e Freesound, rielaborate. L’elenco completo è nel gioco, in Opzioni, Crediti.
